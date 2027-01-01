@@ -26,20 +26,20 @@ From the network layer to the UI: I build web applications with React, TypeScrip
   <a href="https://www.credly.com/badges/ccc26bc5-efc1-4e5e-9043-37f4e7a4f596/public_url">
     <img src="./icons/ccna-introduction-to-networks.png" alt="CCNA: Introduction to Networks" width="120" />
   </a>
-  <!-- PLACEHOLDER: replace with Rafael's own Credly badge link + local icon for CCNA: Switching, Routing, and Wireless Essentials -->
+  <!-- PLACEHOLDER: TODO Rafael: replace generic Credly link with your own badge link for CCNA: Switching, Routing, and Wireless Essentials -->
   <a href="https://www.credly.com/org/cisco/badge/ccna-switching-routing-and-wireless-essentials.1">
-    <img src="https://img.shields.io/badge/CCNA-Switching%2C%20Routing%20%26%20Wireless%20Essentials-049fd9?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA: Switching, Routing, and Wireless Essentials (placeholder badge)" width="120" />
+    <img src="./icons/ccna-switching-routing-wireless-essentials.png" alt="CCNA: Switching, Routing, and Wireless Essentials" width="120" />
   </a>
-  <!-- PLACEHOLDER: replace with Rafael's own Credly badge link + local icon for CCNA: Enterprise Networking, Security, and Automation -->
+  <!-- PLACEHOLDER: TODO Rafael: replace generic Credly link with your own badge link for CCNA: Enterprise Networking, Security, and Automation -->
   <a href="https://www.credly.com/org/cisco/badge/ccna-enterprise-networking-security-and-automation">
-    <img src="https://img.shields.io/badge/CCNA-Enterprise%20Networking%2C%20Security%20%26%20Automation-049fd9?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA: Enterprise Networking, Security, and Automation (placeholder badge)" width="120" />
+    <img src="./icons/ccna-enterprise-networking-security-automation.png" alt="CCNA: Enterprise Networking, Security, and Automation" width="120" />
   </a>
   <a href="https://www.credly.com/badges/261f9c14-c42e-4b2c-b017-43024d6c825c/public_url">
     <img src="./icons/network-security.png" alt="Network Security" width="120" />
   </a>
-  <!-- PLACEHOLDER: replace with Rafael's own Credly badge link + local icon for Endpoint Security -->
+  <!-- PLACEHOLDER: TODO Rafael: replace generic Credly link with your own badge link for Endpoint Security -->
   <a href="https://www.credly.com/org/cisco/badges">
-    <img src="https://img.shields.io/badge/Cisco-Endpoint%20Security-049fd9?style=for-the-badge&logo=cisco&logoColor=white" alt="Endpoint Security (placeholder badge)" width="120" />
+    <img src="./icons/endpoint-security.png" alt="Endpoint Security" width="120" />
   </a>
   <a href="https://www.credly.com/badges/f8f8015e-b382-4615-843b-74a81e922ff9/public_url">
     <img src="./icons/computer-hardware-basics.png" alt="Computer Hardware Basics" width="120" />
